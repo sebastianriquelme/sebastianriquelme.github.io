@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sebastian Riquelme — Seismologist specializing in earthquake source processes, real-time seismology, earthquake early warning, finite-fault modeling, and earthquake–tsunami hazards." />
+  <title>Sebastian Riquelme | Seismologist</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23102A43'/%3E%3Cpath d='M8 34h10l4-13 6 27 7-33 6 24 5-9 4 4h6' fill='none' stroke='%23EAF4F8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <style>
+    :root {
+      --navy: #102A43;
+      --blue: #2878A5;
+      --light-blue: #EAF4F8;
+      --bg: #F7F8FA;
+      --text: #202B33;
+      --muted: #607080;
+      --white: #FFFFFF;
+      --border: #DDE5EB;
+      --max: 1180px;
+      --shadow: 0 12px 30px rgba(16, 42, 67, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 90px 0;
+    }
+
+    .section.alt {
+      background: var(--bg);
+    }
+
+    .section-title {
+      margin: 0 0 14px;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1.05;
+      color: var(--navy);
+      letter-spacing: -0.03em;
+    }
+
+    .section-kicker {
+      margin-bottom: 10px;
+      color: var(--blue);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .section-intro {
+      max-width: 760px;
+      margin: 0 0 44px;
+      color: var(--muted);
+      font-size: 1.06rem;
+    }
+
+    /* NAV */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(221,229,235,0.8);
+    }
+
+    .nav-inner {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #415466;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    /* HERO */
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(40,120,165,0.18), transparent 28%),
+        linear-gradient(135deg, #F9FBFC 0%, #FFFFFF 62%);
+      padding: 88px 0 78px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      align-items: center;
+      gap: 64px;
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(3.2rem, 7vw, 6.6rem);
+      line-height: 0.95;
+      margin: 0 0 22px;
+      color: var(--navy);
+      letter-spacing: -0.055em;
+    }
+
+    .hero-role {
+      font-size: clamp(1.2rem, 2vw, 1.65rem);
+      font-weight: 700;
+      color: #2F526D;
+      margin-bottom: 24px;
+    }
+
+    .hero-meta {
+      color: #4D6274;
+      margin-bottom: 26px;
+    }
+
+    .hero-copy {
+      max-width: 720px;
+      font-size: 1.14rem;
+      color: #405365;
+      margin-bottom: 32px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      transition: 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn.primary {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .btn.primary:hover {
+      transform: translateY(-1px);
+      background: #0b2238;
+    }
+
+    .btn.secondary {
+      border-color: var(--border);
+      background: var(--white);
+      color: var(--navy);
+    }
+
+    .btn.secondary:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .portrait-card {
+      overflow: hidden;
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      background:
+        radial-gradient(circle at 72% 22%, rgba(40,120,165,0.26), transparent 34%),
+        linear-gradient(145deg, #102A43, #1D5575);
+      min-height: 520px;
+      display: grid;
+      place-items: center;
+      border: 1px solid #DCE9F0;
+    }
+
+    .portrait-monogram {
+      padding: 46px;
+      text-align: center;
+      color: #DCEBF3;
+    }
+
+    .portrait-initials {
+      display: block;
+      font-size: clamp(5.5rem, 12vw, 9rem);
+      line-height: 0.9;
+      font-weight: 850;
+      letter-spacing: -0.08em;
+      color: var(--white);
+    }
+
+    .portrait-rule {
+      width: 74px;
+      height: 3px;
+      margin: 30px auto 22px;
+      background: #7EC4E7;
+    }
+
+    .portrait-label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 750;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    /* SCIENTIFIC STATEMENT */
+    .statement {
+      padding: 58px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .statement-inner {
+      max-width: 980px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .statement h2 {
+      margin: 0 0 16px;
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      color: var(--navy);
+      letter-spacing: -0.04em;
+    }
+
+    .statement p {
+      margin: 0 auto;
+      max-width: 820px;
+      font-size: 1.18rem;
+      color: #516576;
+    }
+
+    /* CARDS */
+    .grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .grid-2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 10px 26px rgba(16,42,67,0.04);
+    }
+
+    .card h3 {
+      margin: 0 0 12px;
+      color: var(--navy);
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      margin: 0 0 14px;
+      color: #546879;
+    }
+
+    .tags {
+      font-size: 0.87rem;
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    /* CURRENT RESEARCH */
+    .research-feature {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    .research-copy {
+      padding: 38px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+    }
+
+    .research-copy h3 {
+      margin-top: 0;
+      color: var(--navy);
+      font-size: 1.55rem;
+    }
+
+    .research-art {
+      min-height: 330px;
+      border-radius: 24px;
+      background:
+        linear-gradient(135deg, rgba(16,42,67,0.95), rgba(40,120,165,0.85)),
+        repeating-linear-gradient(
+          90deg,
+          rgba(255,255,255,0.06) 0 1px,
+          transparent 1px 50px
+        );
+      position: relative;
+      overflow: hidden;
+    }
+
+    .research-art::before {
+      content: "";
+      position: absolute;
+      inset: 12% 8%;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 18px;
+      transform: rotate(-3deg);
+    }
+
+    /* FULL WIDTH SCIENCE FIGURE */
+    .science-figure {
+      border-radius: 26px;
+      overflow: hidden;
+      min-height: 420px;
+      display: flex;
+      align-items: flex-end;
+      background:
+        radial-gradient(circle at 72% 32%, rgba(255,196,61,0.82), transparent 9%),
+        radial-gradient(circle at 58% 44%, rgba(255,128,54,0.56), transparent 12%),
+        linear-gradient(145deg, #0D2940 5%, #204E68 42%, #DDEAF0 43%, #EEF4F6 100%);
+      position: relative;
+      box-shadow: var(--shadow);
+    }
+
+    .science-figure::before {
+      content: "";
+      position: absolute;
+      left: 4%;
+      right: 4%;
+      bottom: 28%;
+      height: 2px;
+      background: rgba(255,255,255,0.5);
+      box-shadow:
+        0 -34px 0 rgba(255,255,255,0.15),
+        0 -68px 0 rgba(255,255,255,0.12);
+      transform: rotate(-5deg);
+    }
+
+    .figure-caption {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      padding: 28px 34px;
+      color: white;
+      background: linear-gradient(180deg, transparent, rgba(8,24,38,0.82));
+    }
+
+    .figure-caption strong {
+      display: block;
+      font-size: 1.3rem;
+      margin-bottom: 4px;
+    }
+
+    /* OPERATIONAL */
+    .operational {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .operational .section-kicker {
+      color: #79B9D9;
+    }
+
+    .operational .section-title {
+      color: var(--white);
+    }
+
+    .operational-grid {
+      display: grid;
+      grid-template-columns: 1fr 0.88fr;
+      gap: 54px;
+      align-items: center;
+    }
+
+    .operational p {
+      color: #D7E4ED;
+      font-size: 1.05rem;
+    }
+
+    .ops-visual {
+      min-height: 380px;
+      border-radius: 24px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background:
+        linear-gradient(145deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)),
+        repeating-linear-gradient(
+          0deg,
+          rgba(255,255,255,0.06) 0 1px,
+          transparent 1px 48px
+        );
+      display: grid;
+      place-items: center;
+      color: #AFC7D6;
+      padding: 30px;
+      text-align: center;
+    }
+
+    /* PUBLICATIONS */
+    .pub {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pub:first-child {
+      border-top: 1px solid var(--border);
+    }
+
+    .pub-title {
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .pub-meta {
+      color: #5A6D7C;
+      font-size: 0.95rem;
+    }
+
+    .pub-links {
+      margin-top: 8px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--blue);
+    }
+
+    /* ABOUT */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .about-copy p {
+      color: #4B6070;
+      font-size: 1.04rem;
+    }
+
+    .info-block {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px;
+    }
+
+    .info-block + .info-block {
+      margin-top: 18px;
+    }
+
+    .info-block h3 {
+      margin-top: 0;
+      color: var(--navy);
+    }
+
+    .info-item {
+      margin-bottom: 16px;
+    }
+
+    .info-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-item strong {
+      display: block;
+      color: var(--navy);
+    }
+
+    .info-item span {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    /* CONTACT */
+    .contact {
+      background: #0D2438;
+      color: var(--white);
+      padding: 72px 0;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: end;
+    }
+
+    .contact h2 {
+      margin-top: 0;
+      color: var(--white);
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      letter-spacing: -0.04em;
+    }
+
+    .contact p {
+      color: #C8D8E3;
+    }
+
+    .link-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: flex-end;
+    }
+
+    .link-chip {
+      padding: 10px 14px;
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 999px;
+      color: #EAF4F8;
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+
+    footer {
+      padding: 24px 0;
+      background: #091A29;
+      color: #8FA6B6;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .operational-grid,
+      .two-col,
+      .contact-grid,
+      .research-feature {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-3,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait-card {
+        min-height: 420px;
+      }
+
+      .link-row {
+        justify-content: flex-start;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-inner {
+        align-items: flex-start;
+        padding: 16px 0;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        gap: 14px;
+      }
+
+      .hero {
+        padding-top: 58px;
+      }
+
+      .section {
+        padding: 70px 0;
+      }
+
+      .container {
+        width: min(var(--max), calc(100% - 28px));
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">Sebastian Riquelme</a>
+      <div class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#current-research">Current Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Seismology · Earthquake Source Science</div>
+        <h1>Sebastian<br>Riquelme</h1>
+
+        <div class="hero-role">
+          Seismologist · Earthquake Source Processes · Real-Time Seismology
+        </div>
+
+        <div class="hero-meta">
+          Chief Operations Officer, National Seismological Center (CSN)<br>
+          Researcher, Seismic Risk Program — University of Chile<br>
+          Ph.D. Candidate in Earth Sciences
+        </div>
+
+        <p class="hero-copy">
+          I study how large earthquakes nucleate, propagate, and release seismic moment,
+          and how seismic and geodetic observations can be used to characterize their
+          sources in real time.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="#research">Research</a>
+          <a class="btn secondary" href="#publications">Publications</a>
+          <a class="btn secondary"
+             href="https://scholar.google.fr/citations?user=1V9d67kAAAAJ&hl=en"
+             target="_blank" rel="noopener">Google Scholar</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="portrait-card">
+          <div class="portrait-monogram" aria-label="Sebastian Riquelme, seismologist">
+            <span class="portrait-initials">SR</span>
+            <span class="portrait-rule" aria-hidden="true"></span>
+            <span class="portrait-label">Seismology · Santiago, Chile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SCIENTIFIC STATEMENT -->
+  <section class="statement">
+    <div class="container statement-inner">
+      <h2>Understanding earthquakes from nucleation to real-time response</h2>
+      <p>
+        My research connects <strong>earthquake source physics</strong> with
+        <strong>operational seismology</strong>, from the first seconds of rupture
+        to rapid finite-fault and tsunami characterization.
+      </p>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="section" id="research">
+    <div class="container">
+      <div class="section-kicker">Research</div>
+      <h2 class="section-title">Research Areas</h2>
+      <p class="section-intro">
+        My work spans fundamental earthquake-source physics and the development
+        of operational methods for rapid earthquake and tsunami characterization.
+      </p>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Earthquake Source Processes</h3>
+          <p>
+            Understanding how large earthquakes initiate, propagate, and evolve
+            through complex fault systems.
+          </p>
+          <div class="tags">
+            Nucleation · Rupture dynamics · Rupture velocity · Source complexity
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Real-Time Seismology</h3>
+          <p>
+            Developing methods to rapidly characterize large earthquake sources
+            using complementary seismic and geodetic observations.
+          </p>
+          <div class="tags">
+            W-phase · Strong Motion · GNSS · Finite Faults
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Earthquake Early Warning</h3>
+          <p>
+            Investigating how the first seconds of seismic radiation constrain
+            earthquake location, magnitude, and subsequent source evolution.
+          </p>
+          <div class="tags">
+            P waves · Rapid magnitude · Source evolution · Ground motion
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Earthquake–Tsunami Modeling</h3>
+          <p>
+            Connecting rapid earthquake source characterization with tsunami
+            generation and near-field hazard assessment.
+          </p>
+          <div class="tags">
+            Finite Faults · Tsunami Generation · Rapid Modeling · Warning
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Subduction Zone Processes</h3>
+          <p>
+            Exploring how margin structure, coupling, and fault properties influence
+            the occurrence and behavior of large subduction earthquakes.
+          </p>
+          <div class="tags">
+            Megathrusts · Seismic Gaps · Margin Properties · Segmentation
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Operational Earthquake Science</h3>
+          <p>
+            Translating research methods into robust systems for national-scale
+            seismic monitoring and rapid earthquake response.
+          </p>
+          <div class="tags">
+            Monitoring · Networks · Telemetry · Real-time processing
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRENT RESEARCH -->
+  <section class="section alt" id="current-research">
+    <div class="container">
+      <div class="section-kicker">Current Research</div>
+      <h2 class="section-title">Current Questions</h2>
+      <p class="section-intro">
+        These projects connect earthquake-source physics with observations and
+        operational seismology.
+      </p>
+
+      <div class="research-feature" style="margin-bottom:24px;">
+        <div class="research-copy">
+          <h3>Seismic Nucleation and Rupture Dynamics</h3>
+          <p>
+            Can the early phase of a large earthquake provide information about
+            its subsequent evolution?
+          </p>
+          <p>
+            I investigate the initial seismic radiation of large subduction earthquakes
+            to determine how nucleation duration, source complexity, rupture velocity,
+            and margin properties are related to the final evolution of the rupture.
+          </p>
+        </div>
+        <div class="research-art" role="img" aria-label="Abstract representation of seismic nucleation and rupture dynamics"></div>
+      </div>
+
+      <div class="research-feature" style="margin-bottom:24px;">
+        <div class="research-art" role="img" aria-label="Abstract representation of rapid earthquake source characterization"></div>
+        <div class="research-copy">
+          <h3>Rapid Characterization of Large Earthquakes</h3>
+          <p>
+            Large earthquakes evolve over tens to hundreds of seconds and cannot
+            be fully represented by a single point source.
+          </p>
+          <p>
+            My work combines seismic, strong-motion, and geodetic observations
+            to rapidly estimate earthquake magnitude, source geometry, rupture
+            evolution, and finite-fault slip.
+          </p>
+        </div>
+      </div>
+
+      <div class="research-feature">
+        <div class="research-copy">
+          <h3>From Earthquake Source to Tsunami</h3>
+          <p>
+            How quickly can observations of an ongoing earthquake be transformed
+            into useful information about tsunami generation?
+          </p>
+          <p>
+            I work on integrating rapid finite-fault solutions with tsunami modeling
+            to reduce the time between earthquake detection, source characterization,
+            and assessment of potential coastal impact.
+          </p>
+        </div>
+        <div class="research-art" role="img" aria-label="Abstract representation of earthquake and tsunami source modeling"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCIENCE FIGURE -->
+  <section class="section">
+    <div class="container">
+      <div class="science-figure">
+        <div class="figure-caption">
+          <strong>Large earthquake rupture dynamics</strong>
+          Integrating finite-fault inversion, strong-motion observations, and rupture imaging.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPERATIONAL SEISMOLOGY -->
+  <section class="section operational">
+    <div class="container operational-grid">
+      <div>
+        <div class="section-kicker">Operational Seismology</div>
+        <h2 class="section-title">Science and real-time monitoring</h2>
+
+        <p>
+          At the <strong>National Seismological Center of the University of Chile</strong>,
+          I lead operations associated with Chile's seismic and geodetic monitoring
+          infrastructure and participate directly in the rapid characterization
+          of significant earthquakes.
+        </p>
+
+        <p>
+          My work involves the integration of seismic networks, strong-motion
+          observations, GNSS, telecommunications, real-time processing, and
+          earthquake source analysis.
+        </p>
+
+        <p>
+          This operational experience provides a direct connection between
+          fundamental earthquake science and the information required during
+          major earthquake response.
+        </p>
+      </div>
+
+      <div class="ops-visual">
+        <div>
+          <strong>National-scale earthquake monitoring</strong><br>
+          Seismic networks · Strong motion · GNSS · Real-time analysis
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-kicker">Projects & Collaborations</div>
+      <h2 class="section-title">From research to implementation</h2>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>Rapid Finite-Fault Modeling</h3>
+          <p>
+            Development and implementation of methods for rapid characterization
+            of large earthquake ruptures using seismic and geodetic observations.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Earthquake & Tsunami Early Warning</h3>
+          <p>
+            Operational and research methods for determining earthquake source
+            properties and tsunami potential within the first minutes following
+            large earthquakes.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Open-Source Earthquake Modeling</h3>
+          <p>
+            Development and application of reproducible tools for finite-fault
+            inversion, source analysis, and rapid earthquake characterization.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>International Collaboration</h3>
+          <p>
+            Collaborative work with national and international institutions
+            including seismic, geodetic, and tsunami-warning communities.
+          </p>
+          <div class="tags">
+            CSN · USGS/NEIC · SIO/UCSD · PTWC · International partners
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section class="section alt" id="publications">
+    <div class="container">
+      <div class="section-kicker">Publications</div>
+      <h2 class="section-title">Publication Record</h2>
+      <p class="section-intro">
+        Peer-reviewed research on earthquake source processes, rapid source
+        characterization, seismogeodesy, and earthquake–tsunami hazards.
+      </p>
+
+      <div>
+        <a class="btn primary"
+           href="https://scholar.google.fr/citations?user=1V9d67kAAAAJ&hl=en"
+           target="_blank" rel="noopener">
+          View all publications on Google Scholar
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-kicker">About</div>
+      <h2 class="section-title">About Sebastian Riquelme</h2>
+
+      <div class="two-col">
+        <div class="about-copy">
+          <p>
+            Sebastian Riquelme is a seismologist and Chief Operations Officer
+            at the National Seismological Center (CSN) of the University of Chile,
+            where he leads seismic and geodetic network operations and is actively
+            involved in the real-time characterization of significant earthquakes.
+          </p>
+
+          <p>
+            He is also a researcher at the Seismic Risk Program (PRS) of the
+            University of Chile and a Ph.D. candidate in Earth Sciences.
+          </p>
+
+          <p>
+            His research focuses on <strong>earthquake source processes, seismic
+            nucleation, rupture dynamics, real-time seismology, earthquake early
+            warning, finite-fault modeling, and earthquake–tsunami hazards in
+            subduction zones</strong>.
+          </p>
+
+          <p>
+            A central component of his work is the integration of seismic,
+            strong-motion, and geodetic observations to understand the evolution
+            of large earthquakes and to develop rapid source-characterization
+            methods for operational earthquake and tsunami warning.
+          </p>
+        </div>
+
+        <div>
+          <div class="info-block">
+            <h3>Education</h3>
+
+            <div class="info-item">
+              <strong>Ph.D. Candidate — Earth Sciences</strong>
+              <span>Pontificia Universidad Católica de Chile</span>
+            </div>
+
+            <div class="info-item">
+              <strong>M.Sc. Geophysics–Seismology — 2012</strong>
+              <span>University of Chile</span>
+            </div>
+
+            <div class="info-item">
+              <strong>Industrial Engineering — 2009</strong>
+              <span>University of Chile</span>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <h3>Affiliations</h3>
+
+            <div class="info-item">
+              <strong>National Seismological Center — CSN</strong>
+              <span>University of Chile</span>
+            </div>
+
+            <div class="info-item">
+              <strong>Seismic Risk Program — PRS</strong>
+              <span>University of Chile</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contact</h2>
+        <p>
+          <strong>Sebastian Riquelme</strong><br>
+          National Seismological Center<br>
+          University of Chile<br><br>
+          Blanco Encalada 2002<br>
+          Santiago, Chile<br><br>
+          <a href="mailto:sebastian@dgf.uchile.cl">sebastian@dgf.uchile.cl</a>
+        </p>
+      </div>
+
+      <div class="link-row">
+        <a class="link-chip"
+           href="https://scholar.google.fr/citations?user=1V9d67kAAAAJ&hl=en"
+           target="_blank" rel="noopener">Google Scholar</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Sebastian Riquelme · Seismology · Earthquake Source Science
+  </footer>
+
+</body>
+</html>
